@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-key-diff"
+version = "0.1.0"
+description = "Read-only CSV export comparison by composite keys, with values hidden by default"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+csv-key-diff = "csv_key_diff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
